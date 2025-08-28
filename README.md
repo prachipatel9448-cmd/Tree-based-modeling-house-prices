@@ -2,7 +2,7 @@
 
 ---
 
-# 📂 **README.md for Project 2: Tree-Based Modeling**  
+# 📂 **README.md for Project: Tree-Based Modeling**  
 
 ```markdown
 # 🌳 Tree-Based Modeling with Stratified Sampling & Hyperparameter Tuning
